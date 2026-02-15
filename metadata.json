@@ -1,0 +1,8 @@
+{
+  "name": "Ramjanpur Ideal Technical School - SMS",
+  "description": "A comprehensive School Management System for Ramjanpur Ideal Technical School featuring Admin, Teacher, and Student portals with real-time data synchronization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
